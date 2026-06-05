@@ -1,0 +1,21 @@
+
+
+<div class="container">
+    <div class="row">
+        <div class="col-sm-8 offset-2">
+    <app-pass-count
+    [totalpass]="passarry.length",
+    [checkeddata]="getcheckeddata"
+      > </app-pass-count>
+    <ul class="list-group">
+        <li class="list-group-item" *ngFor="let pass of passarry">
+           {{pass.fullname}}
+        </li>
+    </ul>
+</div>
+
+<div class="col-sm-8 offset-2">
+    <app-pass-card [passobj]="pass" *ngFor="let pass of passarry"> </app-pass-card>
+</div>
+    </div>
+</div>
